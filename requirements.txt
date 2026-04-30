@@ -1,0 +1,12 @@
+Flask
+Flask-SQLAlchemy
+Flask-Login
+Flask-Mail
+Werkzeug
+spacy
+PyPDF2
+python-docx
+nltk
+scikit-learn
+requests
+python-dotenv
